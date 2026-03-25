@@ -1,0 +1,29 @@
+{
+  "name": "landrop",
+  "version": "1.0.0",
+  "description": "Zero-install LAN file transfer — run on each device, share via browser",
+  "main": "server.js",
+  "bin": {
+    "landrop": "./server.js"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "lan",
+    "file-transfer",
+    "local-network",
+    "sharing"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {
+    "chokidar": "^3.6.0",
+    "express": "^4.19.2",
+    "multer": "^2.1.1",
+    "open": "^8.4.2",
+    "qrcode": "^1.5.4"
+  }
+}
